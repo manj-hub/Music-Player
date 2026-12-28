@@ -4,7 +4,7 @@ A beautiful, cinematic web-based music player with dark mode support and custom 
 
 ## Live Demo
 
-🎵 **[Try the Live Demo](https://yourusername.github.io/my-music-player/)**
+🎵 **[Try the Live Demo](https://manj-hub.github.io/Music-Player/)**
 
 ## Key Features
 
